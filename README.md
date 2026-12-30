@@ -17,7 +17,7 @@ Sistema de chatbot inteligente com RAG (Retrieval-Augmented Generation) para res
 
 ---
 
-## 🎯 Sobre o Projeto
+## 🎯 Sobre o Projeto 
 
 Este projeto implementa um chatbot baseado em RAG (Retrieval-Augmented Generation) que utiliza:
 - **LLM local**: Google Flan-T5 Large para geração de respostas
